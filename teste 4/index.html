@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gerador de Senhas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="card">
+
+            <h1>🔐 Gerador de Senhas</h1>
+
+            <p class="descricao">
+                Crie uma senha forte e segura.
+            </p>
+
+            <div class="senha-area">
+
+                <input
+                    type="text"
+                    id="senha"
+                    placeholder="Sua senha aparecerá aqui"
+                    readonly
+                >
+
+                <button id="copiar">
+                    📋
+                </button>
+
+            </div>
+
+            <div class="configuracao">
+
+                <div class="linha">
+                    <label for="tamanho">
+                        Tamanho da senha
+                    </label>
+
+                    <span id="valorTamanho">12</span>
+                </div>
+
+                <input
+                    type="range"
+                    id="tamanho"
+                    min="4"
+                    max="50"
+                    value="12"
+                >
+
+            </div>
+
+            <div class="opcoes">
+
+                <label>
+                    <input type="checkbox" id="maiusculas" checked>
+                    Letras maiúsculas
+                </label>
+
+                <label>
+                    <input type="checkbox" id="minusculas" checked>
+                    Letras minúsculas
+                </label>
+
+                <label>
+                    <input type="checkbox" id="numeros" checked>
+                    Números
+                </label>
+
+                <label>
+                    <input type="checkbox" id="simbolos" checked>
+                    Símbolos
+                </label>
+
+            </div>
+
+            <div class="forca">
+                <div class="linha">
+                    <span>Força da senha</span>
+                    <strong id="textoForca">-</strong>
+                </div>
+
+                <div class="barra">
+                    <div id="barraForca"></div>
+                </div>
+            </div>
+
+            <button id="gerar" class="botao-gerar">
+                Gerar Senha
+            </button>
+
+        </div>
+
+    </main>
+
+    <div id="mensagem" class="mensagem">
+        Senha copiada!
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
